@@ -43,23 +43,30 @@ const Engagements: React.FC = () => {
     {
       category: "Forecasting",
       title: "Scenario-Based Planning Framework",
-      challenge: "An organization needed forecasts for planning but relied on single-point estimates that ignored uncertainty.",
-      role: "Designed a scenario-based forecasting framework with clear assumptions and sensitivity analysis.",
-      outcome: "Leadership gained confidence to compare options, understand risks, and communicate decisions clearly."
+      challenge: "A consumer goods company needed demand forecasts for inventory planning but relied on single-point estimates that left leadership guessing about downside risk.",
+      role: "Built a scenario-based forecasting framework with explicit assumptions, probability-weighted ranges, and sensitivity analysis tied to key business drivers.",
+      outcome: "Planning cycles shortened from 6 weeks to 2 as leadership could compare options and make decisions without repeated back-and-forth."
     },
     {
       category: "Model Review",
       title: "Independent Analytics Assessment",
-      challenge: "A team had multiple analytics models in use but lacked consistent documentation and a clear review process.",
-      role: "Conducted an independent assessment of modeling approaches, assumptions, and governance practices.",
-      outcome: "Provided a prioritized roadmap to strengthen documentation, monitoring, and approval readiness."
+      challenge: "A financial services team had five production models but inconsistent documentation and no formal review process — with a regulatory exam approaching.",
+      role: "Conducted independent validation of each model's methodology, assumptions, and performance, applying the same rigor we used in prior regulatory roles.",
+      outcome: "Delivered findings and a remediation roadmap; the team closed critical gaps in 8 weeks and passed the exam without findings."
     },
     {
       category: "Program Design",
       title: "Analytics Operating Model",
-      challenge: "An organization was scaling analytics but faced unclear ownership, inconsistent standards, and review bottlenecks.",
-      role: "Designed an operating model covering lifecycle governance, review checkpoints, and documentation standards.",
-      outcome: "Improved clarity, reduced review friction, and enabled more reliable decision-making."
+      challenge: "A healthcare organization scaling its analytics function faced unclear ownership, inconsistent standards, and a 10-week average model approval cycle.",
+      role: "Designed an operating model covering lifecycle stages, review checkpoints, RACI matrices, and documentation templates — drawing on experience standing up similar programs.",
+      outcome: "Model approval time dropped to 3 weeks and teams reported less confusion about who owned what."
+    },
+    {
+      category: "Data Engineering",
+      title: "Pipeline Consolidation & Build",
+      challenge: "A retail analytics team had fragile, ad-hoc pipelines causing daily data delays and duplicated transformation logic across a dozen notebooks.",
+      role: "Rebuilt core pipelines with proper orchestration, testing, and monitoring — consolidating scattered jobs into a maintainable, version-controlled system.",
+      outcome: "Data arrived by 6am instead of noon, analysts stopped firefighting, and new data sources could be integrated in days instead of weeks."
     }
   ];
 

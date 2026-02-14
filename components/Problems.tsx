@@ -1,6 +1,6 @@
 import React from 'react';
 import { Reveal } from './Reveal';
-import { AlertTriangle, BarChart2, FileQuestion, Users, Search } from 'lucide-react';
+import { AlertTriangle, BarChart2, FileQuestion, Users, Search, Clock, Database } from 'lucide-react';
 
 const problems = [
   {
@@ -22,6 +22,14 @@ const problems = [
   {
     icon: <Search className="text-cyan-400" />,
     text: "Leadership wants scenarios, not just single numbers."
+  },
+  {
+    icon: <Clock className="text-emerald-400" />,
+    text: "Data arrives late or inconsistently, undermining downstream analysis."
+  },
+  {
+    icon: <Database className="text-violet-400" />,
+    text: "The team can prototype quickly but struggles to productionize."
   }
 ];
 

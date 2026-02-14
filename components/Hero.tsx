@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
 
         <Reveal width="100%" delay={400}>
           <p className="mt-4 text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            We help organizations design, review, and govern high-stakes analytics so leaders can act with confidence.
+            We help organizations design, review, and govern high-stakes analytics — from forecasting frameworks to model validation to production pipelines — so leaders can act with confidence.
           </p>
         </Reveal>
 

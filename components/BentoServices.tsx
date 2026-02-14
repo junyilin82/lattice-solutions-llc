@@ -1,6 +1,6 @@
 import React from 'react';
 import { Reveal } from './Reveal';
-import { ShieldCheck, TrendingUp, Network, BookOpen } from 'lucide-react';
+import { ShieldCheck, TrendingUp, Network, BookOpen, Database } from 'lucide-react';
 
 const BentoServices: React.FC = () => {
   return (
@@ -34,6 +34,9 @@ const BentoServices: React.FC = () => {
                   Move beyond single-point predictions. We build decision-ready forecasting frameworks that include scenarios, uncertainty ranges, and clear explainability for leadership.
                 </p>
               </div>
+              <div className="mt-6 pt-6 border-t border-white/5">
+                <span className="text-sm text-indigo-400 font-medium">Common for: Strategic planning & Demand forecasting</span>
+              </div>
             </div>
           </div>
 
@@ -53,25 +56,50 @@ const BentoServices: React.FC = () => {
           </div>
 
           {/* Card 3: Governance */}
-          <div className="md:col-span-1 group relative p-8 rounded-3xl bg-surface border border-white/5 hover:border-indigo-500/30 transition-all duration-500 overflow-hidden">
+          <div className="md:col-span-1 group relative p-8 rounded-3xl bg-surface border border-white/5 hover:border-indigo-500/30 transition-all duration-500 overflow-hidden flex flex-col">
             <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-6 text-amber-400">
               <BookOpen size={24} />
             </div>
             <h4 className="text-xl font-bold text-white mb-3">Analytics & AI Governance</h4>
-            <p className="text-slate-400 text-sm">
+            <p className="text-slate-400 text-sm flex-grow">
               Design frameworks for ownership, review, and documentation. We help you build the "rules of the road" for responsible AI adoption.
             </p>
+            <div className="mt-6 pt-6 border-t border-white/5">
+              <span className="text-sm text-amber-400 font-medium">Common for: AI adoption & Policy design</span>
+            </div>
           </div>
 
           {/* Card 4: Production Readiness */}
-          <div className="md:col-span-1 group relative p-8 rounded-3xl bg-surface border border-white/5 hover:border-indigo-500/30 transition-all duration-500 overflow-hidden">
+          <div className="md:col-span-1 group relative p-8 rounded-3xl bg-surface border border-white/5 hover:border-indigo-500/30 transition-all duration-500 overflow-hidden flex flex-col">
             <div className="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center mb-6 text-sky-400">
               <Network size={24} />
             </div>
             <h4 className="text-xl font-bold text-white mb-3">Program Operating Model</h4>
-            <p className="text-slate-400 text-sm">
+            <p className="text-slate-400 text-sm flex-grow">
               Clear roadmaps for moving from prototype to production. We define roles, responsibilities, and lifecycle processes.
             </p>
+            <div className="mt-6 pt-6 border-t border-white/5">
+              <span className="text-sm text-sky-400 font-medium">Common for: Scaling teams & Process definition</span>
+            </div>
+          </div>
+
+          {/* Card 5: Data Engineering */}
+          <div className="md:col-span-2 group relative p-8 rounded-3xl bg-surface border border-white/5 hover:border-indigo-500/30 transition-all duration-500 overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-violet-500/5 to-indigo-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative z-10 h-full flex flex-col justify-between">
+              <div>
+                <div className="w-12 h-12 rounded-xl bg-violet-500/10 flex items-center justify-center mb-6 text-violet-400">
+                  <Database size={24} />
+                </div>
+                <h4 className="text-2xl font-bold text-white mb-3">Data Pipeline & Infrastructure</h4>
+                <p className="text-slate-400">
+                  Consolidate fragile, ad-hoc pipelines into reliable, maintainable systems. We build orchestration, testing, and monitoring so your data arrives on time and analysts can trust it.
+                </p>
+              </div>
+              <div className="mt-6 pt-6 border-t border-white/5">
+                <span className="text-sm text-violet-400 font-medium">Common for: Data reliability & Pipeline modernization</span>
+              </div>
+            </div>
           </div>
 
         </div>

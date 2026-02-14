@@ -38,6 +38,7 @@ const Footer: React.FC = () => {
                     <li>• Senior executives needing a second opinion</li>
                     <li>• Teams preparing for audit or public scrutiny</li>
                     <li>• Organizations scaling AI/ML without a roadmap</li>
+                    <li>• Teams needing hands-on help to productionize analytics</li>
                 </ul>
              </div>
           </div>
